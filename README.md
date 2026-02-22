@@ -87,3 +87,62 @@ Each model was evaluated using:
 ---
 
 ## 📂 Project Structure
+CerebroAI/
+│
+├── Parkinson_Dataset.csv
+├── Alzheimer_Dataset.csv
+├── Epilepsy_Dataset.csv
+│
+├── notebooks/
+│ └── predictive_analytics.ipynb
+│
+├── models/
+│ └── trained_models.pkl
+│
+└── README.md
+
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone the repository
+
+2. Install dependencies
+
+3. Open Jupyter Notebook
+
+4. Run the notebook
+
+---
+
+## 📌 Future Improvements
+
+- Deploy as a web application using Flask/Streamlit  
+- Integrate real-time hospital/clinical datasets  
+- Add deep learning models (ANN, CNN)  
+- Build a doctor dashboard for predictions  
+
+---
+
+## 👩‍💻 Author
+
+**Charmmy Lalwani**  
+3rd Year Computer Engineering Student  
+Aspiring Data Analyst / Data Scientist  
+
+---
+
+## 📜 License
+
+This project is developed for academic and research purposes.
+
+---
+
+## ⭐ Acknowledgements
+
+- Scikit-learn Documentation  
+- Open-source medical datasets  
+- Kaggle & research publications  
+
+---
