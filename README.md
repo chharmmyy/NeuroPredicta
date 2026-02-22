@@ -89,16 +89,27 @@ Each model was evaluated using:
 ## 📂 Project Structure
 CerebroAI/
 │
+
 ├── Parkinson_Dataset.csv
+
 ├── Alzheimer_Dataset.csv
+
 ├── Epilepsy_Dataset.csv
+
 │
+
 ├── notebooks/
+
 │ └── predictive_analytics.ipynb
+
 │
+
 ├── models/
+
 │ └── trained_models.pkl
+
 │
+
 └── README.md
 
 
